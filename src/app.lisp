@@ -23,6 +23,7 @@ to /action/strata-shell/<action-name>."
         (fluxion.server:make-fluxion-app
          :port port
          :server :woo
+         :parameter-keys :string
          :static-dir *static-dir*
          :session-ttl 3600
          :reaper-interval 60
